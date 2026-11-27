@@ -1,0 +1,17 @@
+introduction: |-
+  Apply the same Matplotlib style across figures while keeping control of the axes,
+  labels, and data. Use a style context when you want the settings to apply to a single
+  figure.
+sections:
+- title: Style a figure
+  content: |-
+    .. code-block:: python
+
+       import matplotlib.pyplot as plt
+       from MPSPlots.styles import scientific
+
+       with plt.style.context(scientific):
+           fig, ax = plt.subplots()
+           ax.plot([0, 1, 2], [0, 1, 4])
+           ax.set(xlabel="Time (s)", ylabel="Distance (m)")
+           plt.show()

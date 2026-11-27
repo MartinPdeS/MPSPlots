@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "MPSPlots"
 version = "1.9.6"
-description = "A matplotlib wrapper for defered plots and plotting styles."
+description = "Matplotlib styles and colormaps for scientific figures."
 license = {file = "LICENSE"}
 readme = "README.rst"
 requires-python = ">=3.10"
@@ -49,3 +49,10 @@ MPSPlots = ["styles/*.mplstyle"]
 version-file = "MPSPlots/_version.py"
 version-method = "literal"
 conda-recipe = "meta.yaml"
+
+[project.urls]
+Documentation = "https://martinpdes.github.io/MPSPlots/"
+Repository = "https://github.com/MartinPdeS/MPSPlots"
+
+[dependency-groups]
+readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]
