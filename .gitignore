@@ -15,6 +15,7 @@
 !LICENSE
 !meta.yaml
 !pyproject.toml
+!/ruff.toml
 !README.rst
 !notebook.ipynb
 !CMakeLists.txt
