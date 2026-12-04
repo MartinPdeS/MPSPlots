@@ -31,15 +31,15 @@ dependencies = [
 
 
 [project.optional-dependencies]
-release = ["martinpdes-maintenance==0.2.4"]
-testing = ["martinpdes-maintenance[testing]==0.2.4"]
+release = ["martinpdes-maintenance"]
+testing = ["martinpdes-maintenance[testing]"]
 
 
 documentation = [
-    "MartinPdeS-docs==0.6.1",
+    "MartinPdeS-docs",
 ]
 
-dev = ["martinpdes-maintenance[quality]==0.2.4", "flake8 ==7.1.1"]
+dev = ["martinpdes-maintenance[quality]"]
 
 # Include runtime resources when building wheels from a source archive without Git.
 [tool.setuptools.package-data]
@@ -55,4 +55,4 @@ Documentation = "https://martinpdes.github.io/MPSPlots/"
 Repository = "https://github.com/MartinPdeS/MPSPlots"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]
