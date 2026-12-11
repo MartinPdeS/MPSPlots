@@ -23,6 +23,7 @@ globals().update(
         favicon="_static/favicon.svg",
         prefer_installed_package=True,
         html_theme_options={
+            "logo": {"image_dark": "../images/logo-dark.png"},
             "show_nav_level": 1,
             "show_toc_level": 2,
         },
