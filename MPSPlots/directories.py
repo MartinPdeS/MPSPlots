@@ -25,7 +25,7 @@ fonts_directory = root_path.joinpath('fonts')
 
 style_directory = root_path.joinpath('styles')
 
-logo_path = doc_path.joinpath('images/logo.png')
+logo_path = doc_path.joinpath('images/logo-light.svg')
 
 
 

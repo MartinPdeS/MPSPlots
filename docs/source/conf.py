@@ -19,11 +19,11 @@ globals().update(
         package=package_name,
         version="auto",
         repository="MartinPdeS/MPSPlots",
-        logo="../images/logo.png",
+        logo="../images/logo-light.svg",
         favicon="_static/favicon.svg",
         prefer_installed_package=True,
         html_theme_options={
-            "logo": {"image_dark": "../images/logo-dark.png"},
+            "logo": {"image_dark": "../images/logo-dark.svg"},
             "show_nav_level": 1,
             "show_toc_level": 2,
         },
